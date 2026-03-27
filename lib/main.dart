@@ -11,7 +11,7 @@ class BirthdayCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       home: Scaffold(
-        backgroundColor: Color(0xffE2E1E6),
+        backgroundColor: Color.fromARGB(255, 189, 187, 198),
         body: Center(
           child: Image(
             image: AssetImage(
